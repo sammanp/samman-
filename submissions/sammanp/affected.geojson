@@ -1,0 +1,345 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          86.90902724729182,
+          26.57500951747699
+        ]
+      },
+      "properties": {
+        "tile_id": "tile_0000_0017_000000",
+        "area_m2": "430.8577364481896",
+        "area_lost_m2": "430.8577364481896",
+        "pre_flood_land_image": "submissions/sammanp/cutouts/tile_0000_0017_000000_pre.png",
+        "post_flood_land_image": "submissions/sammanp/cutouts/tile_0000_0017_000000_post.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          86.90949384846999,
+          26.57509638467422
+        ]
+      },
+      "properties": {
+        "tile_id": "tile_0000_0018_000001",
+        "area_m2": "2692.5298528986223",
+        "area_lost_m2": "2692.5298528986223",
+        "pre_flood_land_image": "submissions/sammanp/cutouts/tile_0000_0018_000001_pre.png",
+        "post_flood_land_image": "submissions/sammanp/cutouts/tile_0000_0018_000001_post.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          86.91030721284616,
+          26.574981895430515
+        ]
+      },
+      "properties": {
+        "tile_id": "tile_0000_0019_000002",
+        "area_m2": "1767.7142696381193",
+        "area_lost_m2": "1767.7142696381193",
+        "pre_flood_land_image": "submissions/sammanp/cutouts/tile_0000_0019_000002_pre.png",
+        "post_flood_land_image": "submissions/sammanp/cutouts/tile_0000_0019_000002_post.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          86.91095847561695,
+          26.574897334020587
+        ]
+      },
+      "properties": {
+        "tile_id": "tile_0000_0020_000003",
+        "area_m2": "143.9756592329822",
+        "area_lost_m2": "143.9756592329822",
+        "pre_flood_land_image": "submissions/sammanp/cutouts/tile_0000_0020_000003_pre.png",
+        "post_flood_land_image": "submissions/sammanp/cutouts/tile_0000_0020_000003_post.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          86.9089605535307,
+          26.574710176869257
+        ]
+      },
+      "properties": {
+        "tile_id": "tile_0001_0017_000004",
+        "area_m2": "793.6392067180525",
+        "area_lost_m2": "793.6392067180525",
+        "pre_flood_land_image": "submissions/sammanp/cutouts/tile_0001_0017_000004_pre.png",
+        "post_flood_land_image": "submissions/sammanp/cutouts/tile_0001_0017_000004_post.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          86.9091401128816,
+          26.574793475268127
+        ]
+      },
+      "properties": {
+        "tile_id": "tile_0001_0018_000005",
+        "area_m2": "187.608140580448",
+        "area_lost_m2": "187.608140580448",
+        "pre_flood_land_image": "submissions/sammanp/cutouts/tile_0001_0018_000005_pre.png",
+        "post_flood_land_image": "submissions/sammanp/cutouts/tile_0001_0018_000005_post.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          86.91053436509519,
+          26.574761024811647
+        ]
+      },
+      "properties": {
+        "tile_id": "tile_0001_0019_000006",
+        "area_m2": "1687.7089901726936",
+        "area_lost_m2": "1687.7089901726936",
+        "pre_flood_land_image": "submissions/sammanp/cutouts/tile_0001_0019_000006_pre.png",
+        "post_flood_land_image": "submissions/sammanp/cutouts/tile_0001_0019_000006_post.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          86.91131951572262,
+          26.574676141767124
+        ]
+      },
+      "properties": {
+        "tile_id": "tile_0001_0020_000007",
+        "area_m2": "1899.619589784791",
+        "area_lost_m2": "1899.619589784791",
+        "pre_flood_land_image": "submissions/sammanp/cutouts/tile_0001_0020_000007_pre.png",
+        "post_flood_land_image": "submissions/sammanp/cutouts/tile_0001_0020_000007_post.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          86.91216403609674,
+          26.574276192088757
+        ]
+      },
+      "properties": {
+        "tile_id": "tile_0001_0021_000008",
+        "area_m2": "1706.0571700825694",
+        "area_lost_m2": "1706.0571700825694",
+        "pre_flood_land_image": "submissions/sammanp/cutouts/tile_0001_0021_000008_pre.png",
+        "post_flood_land_image": "submissions/sammanp/cutouts/tile_0001_0021_000008_post.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          86.9130722505356,
+          26.57409181296826
+        ]
+      },
+      "properties": {
+        "tile_id": "tile_0001_0022_000009",
+        "area_m2": "93.84405061430871",
+        "area_lost_m2": "93.84405061430871",
+        "pre_flood_land_image": "submissions/sammanp/cutouts/tile_0001_0022_000009_pre.png",
+        "post_flood_land_image": "submissions/sammanp/cutouts/tile_0001_0022_000009_post.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          86.912519223939,
+          26.573996275516656
+        ]
+      },
+      "properties": {
+        "tile_id": "tile_0002_0021_000010",
+        "area_m2": "429.9019277452877",
+        "area_lost_m2": "429.9019277452877",
+        "pre_flood_land_image": "submissions/sammanp/cutouts/tile_0002_0021_000010_pre.png",
+        "post_flood_land_image": "submissions/sammanp/cutouts/tile_0002_0021_000010_post.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          86.91314533940333,
+          26.573795002873617
+        ]
+      },
+      "properties": {
+        "tile_id": "tile_0002_0022_000011",
+        "area_m2": "4534.748853093116",
+        "area_lost_m2": "4534.748853093116",
+        "pre_flood_land_image": "submissions/sammanp/cutouts/tile_0002_0022_000011_pre.png",
+        "post_flood_land_image": "submissions/sammanp/cutouts/tile_0002_0022_000011_post.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          86.91385323612765,
+          26.57349618533868
+        ]
+      },
+      "properties": {
+        "tile_id": "tile_0002_0023_000012",
+        "area_m2": "3106.017532736975",
+        "area_lost_m2": "3106.017532736975",
+        "pre_flood_land_image": "submissions/sammanp/cutouts/tile_0002_0023_000012_pre.png",
+        "post_flood_land_image": "submissions/sammanp/cutouts/tile_0002_0023_000012_post.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          86.9141282637335,
+          26.573113852742384
+        ]
+      },
+      "properties": {
+        "tile_id": "tile_0003_0023_000013",
+        "area_m2": "1686.1246535675243",
+        "area_lost_m2": "1686.1246535675243",
+        "pre_flood_land_image": "submissions/sammanp/cutouts/tile_0003_0023_000013_pre.png",
+        "post_flood_land_image": "submissions/sammanp/cutouts/tile_0003_0023_000013_post.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          86.91478834981794,
+          26.57273362801497
+        ]
+      },
+      "properties": {
+        "tile_id": "tile_0003_0024_000014",
+        "area_m2": "1852.4056151250056",
+        "area_lost_m2": "1852.4056151250056",
+        "pre_flood_land_image": "submissions/sammanp/cutouts/tile_0003_0024_000014_pre.png",
+        "post_flood_land_image": "submissions/sammanp/cutouts/tile_0003_0024_000014_post.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          86.91539111310769,
+          26.572513984094176
+        ]
+      },
+      "properties": {
+        "tile_id": "tile_0003_0025_000015",
+        "area_m2": "166.99502875965715",
+        "area_lost_m2": "166.99502875965715",
+        "pre_flood_land_image": "submissions/sammanp/cutouts/tile_0003_0025_000015_pre.png",
+        "post_flood_land_image": "submissions/sammanp/cutouts/tile_0003_0025_000015_post.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          86.91652696069504,
+          26.572517855811256
+        ]
+      },
+      "properties": {
+        "tile_id": "tile_0003_0026_000016",
+        "area_m2": "151.4082806079408",
+        "area_lost_m2": "151.4082806079408",
+        "pre_flood_land_image": "submissions/sammanp/cutouts/tile_0003_0026_000016_pre.png",
+        "post_flood_land_image": "submissions/sammanp/cutouts/tile_0003_0026_000016_post.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          86.91522697070094,
+          26.57241361041343
+        ]
+      },
+      "properties": {
+        "tile_id": "tile_0004_0024_000017",
+        "area_m2": "219.4901254380323",
+        "area_lost_m2": "219.4901254380323",
+        "pre_flood_land_image": "submissions/sammanp/cutouts/tile_0004_0024_000017_pre.png",
+        "post_flood_land_image": "submissions/sammanp/cutouts/tile_0004_0024_000017_post.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          86.91579587043846,
+          26.57219289050914
+        ]
+      },
+      "properties": {
+        "tile_id": "tile_0004_0025_000018",
+        "area_m2": "3364.4708094595344",
+        "area_lost_m2": "3364.4708094595344",
+        "pre_flood_land_image": "submissions/sammanp/cutouts/tile_0004_0025_000018_pre.png",
+        "post_flood_land_image": "submissions/sammanp/cutouts/tile_0004_0025_000018_post.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          86.9164681874711,
+          26.572035417261954
+        ]
+      },
+      "properties": {
+        "tile_id": "tile_0004_0026_000019",
+        "area_m2": "4456.028522673815",
+        "area_lost_m2": "4456.028522673815",
+        "pre_flood_land_image": "submissions/sammanp/cutouts/tile_0004_0026_000019_pre.png",
+        "post_flood_land_image": "submissions/sammanp/cutouts/tile_0004_0026_000019_post.png"
+      }
+    }
+  ]
+}
